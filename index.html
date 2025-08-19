@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Genie Console</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body class="light">
+  <aside class="sidebar">
+    <h1>🧞 Genie</h1>
+    <button onclick="showTab('chat')">💬 Chat</button>
+    <button onclick="showTab('search')">🔍 Search</button>
+    <button onclick="showTab('history')">🕘 History</button>
+    <button onclick="toggleTheme()">🌗 Theme</button>
+  </aside>
+  <main class="main-area">
+    <section id="chatTab" class="tab active">
+      <div id="chatHistory" class="scrollable"></div>
+      <form id="askForm">
+        <input type="text" id="prompt" placeholder="Ask Genie anything..." autocomplete="off" />
+        <button type="submit">➤</button>
+      </form>
+    </section>
+
+    <section id="searchTab" class="tab">
+  <div id="searchConsole" class="search-console">
+    <input type="text" id="searchInput" placeholder="Search past prompts or responses..." />
+    <button onclick="searchChats()">Search</button>
+  </div>
+  <div id="searchResults" class="scrollable"></div>
+  </section>
+
+    <section id="historyTab" class="tab">
+      <div id="chatTimeline" class="scrollable"></div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
